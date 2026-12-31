@@ -19,6 +19,7 @@ Here are some projects I've built during my learning journey:
 | [Coffee Machine](https://github.com/parichehr-ship-it/Coffee-Machine) | A coffee machine simulation built with object-oriented programming. |
 | [Quiz Game](https://github.com/parichehr-ship-it/Quiz-Game) | A true-or-false quiz application with a score tracker. |
 | [Hirst Painting](https://github.com/parichehr-ship-it/Hirst-Painting) | A Turtle Graphics project that creates a dot painting using an extracted RGB color palette. |
+| [Turtle Graphics Exercises](https://github.com/parichehr-ship-it/Turtle-Graphics-Exercises) | A collection of five exercises exploring Turtle graphics, shapes, random walks, RGB colors, and spirographs. |
 
 ## 🛠️ Tools & Technologies
 
